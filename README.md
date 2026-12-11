@@ -143,6 +143,8 @@ Marketplace search on 2026-10-11, results in the order GitHub displayed them: [`
 
 - [akretion/factur-x](https://github.com/akretion/factur-x) — Python Factur-X / Order-X / UBL. API `license.spdx_id` = **`NOASSERTION`** ; `LICENSE.txt` = BSD 3-clause. **`stargazers_count` = 310**. Last push / release `7.5` (2026-10-09).
 
+- [Antoine-Collard/facturx-laravel-rust](https://github.com/Antoine-Collard/facturx-laravel-rust) — Rust (Laravel Rust) ; API description « French e-invoicing for Laravel Rust: Factur-X / ZUGFeRD PDF/A-3 e-invoices checked against EN 16931 and the official French rules (FNFE-MPE FR CTC), with credit notes, deposits, gap-free numbering and validation of received invoices. » MIT. **`stargazers_count` = 2**. Created 2026-12-02 ; release `v0.5.2` (2026-12-04).
+
 - [attestwire/en16931](https://github.com/attestwire/en16931) — TypeScript EN 16931 validator and generator ; description API « EN 16931 e-invoice validator and generator for TypeScript. XRechnung, Peppol BIS, Factur-X, UBL and CII. Zero deps. » MIT. **`stargazers_count` = 1**. Last push 2026-10-04 ; release `v0.14.1` (`published_at` 2026-10-06 ; notes « Released 2026-10-04 »).
 
 - [horstoeko/zugferd](https://github.com/horstoeko/zugferd) — PHP ZUGFeRD / XRechnung / Factur-X. MIT. **`stargazers_count` = 437**. Last push 2026-10-02 ; release `v1.0.132` (2026-08-30). README names [horstoeko/invoicesuite](https://github.com/horstoeko/invoicesuite) as « The official successor and primary focus of future development ».
