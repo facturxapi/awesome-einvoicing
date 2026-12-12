@@ -153,6 +153,8 @@ Marketplace search on 2026-10-11, results in the order GitHub displayed them: [`
 
 - [attestwire/en16931](https://github.com/attestwire/en16931) — TypeScript EN 16931 validator and generator ; description API « EN 16931 e-invoice validator and generator for TypeScript. XRechnung, Peppol BIS, Factur-X, UBL and CII. Zero deps. » MIT. **`stargazers_count` = 1**. Last push 2026-10-04 ; release `v0.14.1` (`published_at` 2026-10-06 ; notes « Released 2026-10-04 »).
 
+- [ballostark-wq/peppol-xrechnung-ubl-toolkit](https://github.com/ballostark-wq/peppol-xrechnung-ubl-toolkit) — Python 3 & Node.js stdlib EN 16931 / Peppol BIS 3.0 / XRechnung 3.0.2 validator and JSON-to-UBL 2.1 compiler ; API description « Zero-dependency offline CEN EN 16931, Peppol BIS Billing 3.0 & German XRechnung 3.0.2 validator and JSON-to-UBL 2.1 XML compiler (Python 3 & Node.js stdlib). » MIT. **`stargazers_count` = 0**. Last push 2026-12-12 ; release `v2.1.0` (2026-12-12).
+
 - [horstoeko/zugferd](https://github.com/horstoeko/zugferd) — PHP ZUGFeRD / XRechnung / Factur-X. MIT. **`stargazers_count` = 437**. Last push 2026-10-02 ; release `v1.0.132` (2026-08-30). README names [horstoeko/invoicesuite](https://github.com/horstoeko/invoicesuite) as « The official successor and primary focus of future development ».
 
 - [kadour-ia/Facturx-lire](https://github.com/kadour-ia/Facturx-lire) — API description « Lire en clair une facture électronique reçue (Factur-X, ZUGFeRD, CII, UBL) — gratuit, 100% local. Réforme 2026. » MIT. **`stargazers_count` = 0**. Last push 2026-10-11. **No GitHub release**. README: written and maintained by an autonomous AI agent (declared). Claims: theirs, not restated.
