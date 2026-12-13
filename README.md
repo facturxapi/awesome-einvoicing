@@ -109,7 +109,7 @@ Tools that present themselves as a validator, converter, generator or API. **Not
 
 - [Kontevia — E-Rechnung prüfen](https://kontevia.de/tools/e-rechnung-pruefen) — H1 « E-Rechnung prüfen: XRechnung und ZUGFeRD Validator online, ohne Upload » ; page states « Kostenlos, ohne Anmeldung » and « Die Prüfung läuft in Ihrem Browser, die Datei wird nicht hochgeladen » ; « Der Prüfer ist keine Schematron-Validierung ». Price [non-mesure].
 
-- [LightningPDF — ZUGFeRD / Factur-X Validator](https://lightningpdf.dev/tools/zugferd-validator) — H1 « ZUGFeRD / Factur-X Validator » ; meta description « Validate a ZUGFeRD or Factur-X invoice, XML or hybrid PDF, against the EN 16931 business rules. Instant results, no signup. » ; docs state it checks « 23 EN 16931 business rules » and is « not the full official rule set ». Submitted by the operator.
+- [LightningPDF — ZUGFeRD / Factur-X Validator](https://lightningpdf.dev/tools/zugferd-validator) — H1 « ZUGFeRD / Factur-X Validator » ; meta description « Validate a ZUGFeRD or Factur-X invoice, XML or hybrid PDF, against the EN 16931 business rules. Instant results, no signup. » ; docs state it checks « 23 EN 16931 business rules » and is « not the full official rule set ». No price on the validator page. [Legal notice](https://lightningpdf.dev/legal-notice): « LightningPDF is operated by Munyala Eliud, Nairobi, Kenya. » Submitted by the operator.
 
 - [Mustangproject — CLI validate](https://www.mustangproject.org/commandline/) — home: « Mustangproject 2.26.0 was released on 25.08.2026 » ; « Support for ZUGFeRD 2.5.2 (=Factur-X 1.09.2, #1216) » (2.25.0 note). CLI page: Validate + `Mustang-CLI-2.26.0.jar`. CLI **not executed** this run (`[non-mesure]` runtime).
 
