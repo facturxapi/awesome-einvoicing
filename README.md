@@ -197,6 +197,8 @@ Marketplace search on 2026-10-11, results in the order GitHub displayed them: [`
 
 - [stephanstapel/ZUGFeRD-csharp](https://github.com/stephanstapel/ZUGFeRD-csharp) — C# ZUGFeRD read / write. Apache-2.0 (`LICENSE.txt`). **`stargazers_count` = 395**. Last push / release `18.0.1` (2026-10-09). README: « My maintenance of this project will end on November 30, 2026. » ; names FactoorSharp as « the commercial successor ».
 
+- [Zhangxiancheng63/facturcheck-mcp](https://github.com/Zhangxiancheng63/facturcheck-mcp) — TypeScript EN 16931 / ZUGFeRD 2.3 / Factur-X 1.07 / German XRechnung 3.0 validator, UN/CEFACT CII XML generator, and stdio MCP server ; API description « Deterministic EU EN 16931, XRechnung 3.0, ZUGFeRD 2.3 & Factur-X 1.07 e-invoice validator, XML generator & MCP server (zero runtime LLM calls, XXE-hardened). » MIT. **`stargazers_count` = 0**. Created 2026-12-21 ; last push 2026-12-21 ; **No GitHub release**.
+
 - [ZUGFeRD/mustangproject](https://github.com/ZUGFeRD/mustangproject) — Java library / CLI to read, write, convert and validate Factur-X/ZUGFeRD and XRechnung. Apache-2.0. **`stargazers_count` = 480**. Last push 2026-10-10 ; release `core-2.26.0` (2026-08-25).
 
 ## Visualization
