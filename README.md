@@ -205,6 +205,8 @@ Marketplace search on 2026-10-11, results in the order GitHub displayed them: [`
 
 - [itplr-kosit/xrechnung-visualization](https://github.com/itplr-kosit/xrechnung-visualization) — GitHub mirror of KoSIT ([GitLab](https://projekte.kosit.org/xrechnung/xrechnung-visualization) HTTP 200). API description « XSL transformators for web and pdf rendering of German CIUS XRechnung or EN16931-1:2017 [MIRROR OF GitLab] » ; README: UBL Invoice / CreditNote or CII (XRechnung or EN 16931) rendered to HTML or PDF through XSL ; « Visualizations generated from an XRechnung are NOT valid instances of XRechnung. » Apache-2.0. **`stargazers_count` = 134** (2026-11-07). Last push 2026-10-13 ; release `v2026-10-13` « XRechnung Visualization 2026-10-13 compatible with XRechnung 3.0 » (2026-10-13).
 
+- [Millhouse XRechnung & ZUGFeRD Viewer](https://millhousedata.com/xrechnung-viewer/) — title « XRechnung & ZUGFeRD Viewer (100 % im Browser, ohne Upload) » ; H1 « XRechnung & ZUGFeRD Viewer — 100 % lokal im Browser » ; browser-local reader for XRechnung (UBL/CII), ZUGFeRD PDF and SEPA `pain.001` XML (French Factur-X counterpart at [`/factur-x-viewer/`](https://millhousedata.com/factur-x-viewer/)). Free (`0 €`), no registration. Submitted by the operator.
+
 - [phax/phlox](https://github.com/phax/phlox) — API description « EN 16931 eInvoicing Visualization in HTML and PDF » ; README: reads UBL 2.1 / 2.5 and CII D16B / D25A, renders to HTML, PDF (optionally PDF/A, PDF/UA or ZUGFeRD / Factur-X) or plain text ; « No validation: phlox only visualizes. » Apache-2.0. **`stargazers_count` = 7**. Last push 2026-11-04 ; release `v0.6.1` (2026-11-04).
 
 ## Corpora
