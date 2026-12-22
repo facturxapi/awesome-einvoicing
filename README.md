@@ -189,7 +189,7 @@ Marketplace search on 2026-10-11, results in the order GitHub displayed them: [`
 
 ## Visualization
 
-- [Aktenfein](https://aktenfein.de/e-rechnung-anzeigen/) — German browser reader for invoice XML, including XML embedded in a PDF, with a separate text summary of the invoice fields. The page describes the tool as free. Submitted by the operator.
+- [Aktenfein — E-Rechnung anzeigen](https://aktenfein.de/e-rechnung-anzeigen/) — H1 « E-Rechnung anzeigen » ; meta description « Lies Absender, Rechnungsnummer und Zahlbetrag aus deiner XML-Rechnung oder der eingebetteten XML einer ZUGFeRD-PDF. Kostenlos im Browser, ohne Upload. » ; page states « Keine vollständige Format-, PDF/A-, Signatur-, ZUGFeRD- oder Steuerprüfung; PDF-Bild und XML können abweichen. » ; [Impressum](https://aktenfein.de/impressum/) (Tom Gerling, Einzelunternehmer, Ahaus). Submitted by the operator.
 
 - [Factur-X Viewer](https://facturxviewer.fr/en) — title « Factur-X Viewer: free e-invoice viewer for ZUGFeRD, Factur-X and XRechnung » ; H1 « Read your e-invoices in one click » ; Chrome extension plus web reader [`/en/reader`](https://facturxviewer.fr/en/reader) ; page states « 100% local: your invoices never leave your computer ». Pricing on the page: Free `0 €` ; Pro « 49 € one-time payment » (several invoices at once, CSV exports). Submitted by the operator.
 
