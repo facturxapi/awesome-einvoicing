@@ -177,6 +177,8 @@ Marketplace search on 2026-10-11, results in the order GitHub displayed them: [`
 
 - [kadour-ia/Facturx-lire](https://github.com/kadour-ia/Facturx-lire) — API description « Lire en clair une facture électronique reçue (Factur-X, ZUGFeRD, CII, UBL) — gratuit, 100% local. Réforme 2026. » MIT. **`stargazers_count` = 0**. Last push 2026-10-11. **No GitHub release**. README: written and maintained by an autonomous AI agent (declared). Claims: theirs, not restated.
 
+- [lulurara885/ocss-registry](https://github.com/lulurara885/ocss-registry) — Python (stdlib-only) e-invoicing compliance registry, executable validators (XRechnung 3.0.2, KSeF), and MCP server ; API description « Open Commerce Statutory Schema (OCSS) — Source-verified global e-commerce VAT, e-invoicing & payout reconciliation compliance registry and MCP server » Apache-2.0. stargazers_count = 0. Last push 2026-12-21 ; release v1.0.0. Submitted by the operator.
+
 - [NaluKit/paniolo](https://github.com/NaluKit/paniolo) — API description « Java library for creating, reading, validating, and visualizing electronic invoices, supporting XRechnung, ZUGFeRD/Factur-X, UBL, and CII. » Apache-2.0. **`stargazers_count` = 1**. Created 2026-11-01 ; release `1.3.0` (2026-11-29).
 
 - [phax/en16931-cii2ubl](https://github.com/phax/en16931-cii2ubl) — API description « Converter for EN16931 invoices from CII to UBL » ; README: EN 16931:2017 CII D16B → UBL 2.1, EN 16931:2026 CII D25A → UBL 2.5. Apache-2.0. **`stargazers_count` = 47**. Last push 2026-10-08 ; release `v4.0.2` (2026-10-07).
