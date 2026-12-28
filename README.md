@@ -239,6 +239,8 @@ Only publicly licensed, still-living example sets. FNFE ZIP (email gate) and FeR
 
 - [kobima6813/einvoice-conformance-matrix](https://github.com/kobima6813/einvoice-conformance-matrix) — API description « Reproducible cross-validator conformance matrix for EN 16931 e-invoice generators (KoSIT/XRechnung, CEN, Peppol BIS, due-vs-charged), with a GitHub Action. » Apache-2.0. **`stargazers_count` = 0**. Last push 2026-10-20 ; **No release**.
 
+- [taxtello/kaputte-e-rechnung](https://github.com/taxtello/kaputte-e-rechnung) — [`README.en.md`](https://github.com/taxtello/kaputte-e-rechnung/blob/main/README.en.md): « 51 deliberately broken German e-invoices for testing, each with a corrected version. » XRechnung (UBL and CII) and ZUGFeRD / Factur-X ; expected verdicts (KoSIT validator, Mustang) in `faelle.json`, which marks 12 of the 51 as accepted although the invoice is wrong. MIT. Submitted by the operator.
+
 ## Related lists
 
 - [causa-prima-ai/awesome-invoicing](https://github.com/causa-prima-ai/awesome-invoicing) — « curated list of invoicing and e-invoicing tools […] EN 16931, XRechnung, ZUGFeRD, Peppol BIS, Factur-X ». File `LICENSE` = CC0 1.0 (API `NOASSERTION`). Last push 2026-07-07 ; **`stargazers_count` = 1**.
