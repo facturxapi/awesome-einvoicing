@@ -321,6 +321,8 @@ Aucun dépôt de la liste principale n’est `archived`.
 | `licence: null` | e-invoice-be/awesome-peppol |
 | n/a | sites validateurs, FNFE gate, FeRD Infopaket, boutique AFNOR, pages .gouv, ITB |
 
+| `xrechnung-klar.de` | 2026-12-31 | GET 200 | n/a (hosted web tool) | H1 « Validator grün ≠ Rechnung richtig. » ; « Kostenloser XML- & ZUGFeRD-Viewer » ; Impressum present (`/impressum`) |
+
 ---
 
 *Fin des checks 11 oct. 2026.*
