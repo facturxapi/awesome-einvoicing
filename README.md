@@ -261,6 +261,8 @@ Marketplace search on 2026-10-11, results in the order GitHub displayed them: [`
 
 - [phax/phlox](https://github.com/phax/phlox) — API description « EN 16931 eInvoicing Visualization in HTML and PDF » ; README: reads UBL 2.1 / 2.5 and CII D16B / D25A, renders to HTML, PDF (optionally PDF/A, PDF/UA or ZUGFeRD / Factur-X) or plain text ; « No validation: phlox only visualizes. » Apache-2.0. **`stargazers_count` = 7**. Last push 2026-11-04 ; release `v0.6.1` (2026-11-04).
 
+- [xrechnung-klar.de](https://xrechnung-klar.de/) — H1 « Validator grün ≠ Rechnung richtig. » ; section « Kostenloser XML- & ZUGFeRD-Viewer » ; free browser-based viewer and 8-field basic structure check (including `Netto + Steuer = Brutto`) for XRechnung (UBL / CreditNote) and ZUGFeRD / Factur-X (CII XML and embedded XML in PDFs) ; footer states « kein Ersatz für KoSIT-Zertifizierung / Steuerberatung » ; processed in memory, no login, no cookies, no permanent storage ; two planned add-ons are in waitlist only (no payment yet): SummenGuard (« Geplant: ab 29 € / Monat ») and BelegGuard (« Geplant: ab 19 € / Monat »). [Impressum](https://xrechnung-klar.de/impressum) (Tim Le Large, Karlsruhe, Germany). Submitted by the operator.
+
 ## Corpora
 
 Only publicly licensed, still-living example sets. FNFE ZIP (email gate) and FeRD Infopaket are **not** redistributable corpora here.
